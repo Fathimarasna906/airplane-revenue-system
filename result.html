@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title> Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container result-box">
+    <h2>Revenue Result</h2>
+
+    <p><strong>Base Revenue:</strong> ${{ base }}</p>
+    
+    <h3>Adjustments:</h3>
+    <ul>
+        {% for d in details %}
+            <li>{{ d }}</li>
+        {% endfor %}
+    </ul>
+
+    <p><strong>Final Revenue:</strong> ${{ final }}</p>
+
+    <a href="/">Go Back</a>
+</div>   
+</body>
+</html>
